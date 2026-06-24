@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import Navbar from "@/components/layout/Navbar";
 import Hero from "@/components/sections/Hero";
 import Manifesto from "@/components/sections/Manifesto";
+import About from "@/components/sections/About";
 import Projects from "@/components/sections/Projects";
 import Services from "@/components/sections/Services";
 import Studio from "@/components/sections/Studio";
@@ -9,7 +10,6 @@ import Footer from "@/components/sections/Footer";
 
 export default function Home() {
   useEffect(() => {
-    // Add dark class to html to force dark mode
     document.documentElement.classList.add("dark");
     return () => document.documentElement.classList.remove("dark");
   }, []);
@@ -20,6 +20,7 @@ export default function Home() {
       <main>
         <Hero />
         <Manifesto />
+        <About />
         <Projects />
         <Services />
         <Studio />
