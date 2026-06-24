@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "QXf_C55HSx1_5BW9k9X6X"
+uri = "file://artifacts/shine/src/assets/hero-bg.png"
+type = "image"
+title = "Hero luminous abstract background"
+
+[[generated]]
+id = "fvcdQMzn5RkQ2dKeOwr0G"
+uri = "file://artifacts/shine/src/assets/project-aura.png"
+type = "image"
+title = "Aura light installation"
+
+[[generated]]
+id = "iVUOoMRDJn-_UphdfsOEd"
+uri = "file://artifacts/shine/src/assets/project-vessel.png"
+type = "image"
+title = "Vessel ceramics branding"
+
+[[generated]]
+id = "rWxiwdeBqDXK7ygID763B"
+uri = "file://artifacts/shine/src/assets/project-echo.png"
+type = "image"
+title = "Echo spatial design"
+
+[[generated]]
+id = "9svtUH5m8zJyEni7YW9on"
+uri = "file://artifacts/shine/src/assets/project-prism.png"
+type = "image"
+title = "Prism editorial publication"
+
+[[generated]]
+id = "hXY9iRqvYcyx1omkRa1vW"
+uri = "file://artifacts/shine/src/assets/project-lumina.png"
+type = "image"
+title = "Lumina lighting collection"
+
+[[generated]]
+id = "ASRsNSNCs6nAWVrEW3duq"
+uri = "file://artifacts/shine/src/assets/studio.png"
+type = "image"
+title = "Creative studio interior"
