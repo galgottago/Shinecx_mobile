@@ -9,7 +9,7 @@ export default function Studio() {
           <div className="absolute inset-0">
             <img
               src={studioImg}
-              alt="Shine field team on-site"
+              alt="Shine field operations"
               className="w-full h-full object-cover opacity-40 grayscale hover:grayscale-0 transition-all duration-1000"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent" />
@@ -22,12 +22,12 @@ export default function Studio() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <h2 className="font-display text-4xl md:text-6xl font-bold mb-6">Global Reach</h2>
+              <h2 className="font-display text-4xl md:text-6xl font-bold mb-6">Global Reach. Zero Compromise.</h2>
               <p className="text-lg md:text-xl text-muted-foreground mb-6 leading-relaxed">
-                Our teams are deployed wherever the work is. From the Gulf to the Pacific, from sub-Saharan Africa to Northern Europe — we operate in demanding environments and remote locations as a matter of course.
+                From nuclear research labs in New Mexico to submarine support facilities in Georgia, from defense installations in Malaysia to calibration labs in Guam — the geography changes. The standard does not.
               </p>
               <p className="text-base text-muted-foreground mb-10 leading-relaxed">
-                Every project, regardless of geography, receives the same level of preparation, technical rigour, and accountability. We don't send juniors to difficult jobs. We send the right people.
+                Independent, experienced, and audit-ready from day one. With 20+ years in government, defense, aerospace, healthcare, and research environments, Shine brings the depth that mission-critical work demands.
               </p>
 
               <div className="flex gap-4">

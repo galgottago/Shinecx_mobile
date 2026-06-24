@@ -20,10 +20,10 @@ export default function Manifesto() {
             </h3>
             <div className="mt-12 text-muted-foreground text-lg md:text-xl font-light leading-relaxed max-w-2xl">
               <p className="mb-6">
-                Twenty years of validation. Hundreds of mission-critical control systems signed off without compromise. Shine was built on the understanding that failure is not an option — and that understanding shapes every decision we make on every project.
+                Twenty years of validation across the world's most accountable environments — nuclear research, naval submarine support, aerospace defense, and international government facilities. Shine brings that same standard to every project, without exception.
               </p>
               <p>
-                We operate in the world's most demanding industrial environments — oil and gas, power generation, LNG, petrochemical, steel, water — wherever precision control is the difference between a system that performs and one that fails.
+                From Los Alamos to Guam, from Malaysia to Georgia — we operate where the margin for error is zero and the documentation has to hold up to federal scrutiny. Our work doesn't just get signed off. It stays signed off.
               </p>
             </div>
           </div>
@@ -38,15 +38,31 @@ export default function Manifesto() {
           className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-24 pt-16 border-t border-border"
         >
           {[
-            { value: "200+", label: "Projects Delivered" },
-            { value: "30+", label: "Countries" },
             { value: "20+", label: "Years of Validation" },
+            { value: "7+", label: "Countries" },
             { value: "100%", label: "FAT / SAT Pass Rate" },
+            { value: "9", label: "Platform Certifications" },
           ].map((stat) => (
             <div key={stat.label}>
               <p className="font-display text-4xl md:text-5xl font-bold text-gradient-chrome mb-2">{stat.value}</p>
               <p className="text-sm text-muted-foreground uppercase tracking-widest">{stat.label}</p>
             </div>
+          ))}
+        </motion.div>
+
+        {/* Awards strip */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8, delay: 0.5 }}
+          className="mt-16 flex flex-wrap gap-4"
+        >
+          {["Tech of the Year", "Top Gun Award", "Team Player Award", "Bravo Win Together Award"].map((award) => (
+            <span key={award} className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel border border-white/10 text-sm text-muted-foreground">
+              <span className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ background: "linear-gradient(135deg, #38bdf8, #e879f9)" }} />
+              {award}
+            </span>
           ))}
         </motion.div>
       </div>

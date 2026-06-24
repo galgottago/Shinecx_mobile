@@ -9,44 +9,49 @@ import projectVantage from "@/assets/project-vantage.png";
 
 const projects = [
   {
-    id: "atlas",
-    title: "Atlas",
-    category: "DCS Commissioning — Petrochemical",
-    location: "Oman",
-    year: "2024",
+    id: "lanl",
+    title: "Los Alamos National Laboratory",
+    category: "Metrology & Calibration Laboratory Buildout",
+    location: "New Mexico, USA",
+    year: "2021",
+    tag: "DOE / Nuclear Research",
     image: projectAtlas,
   },
   {
-    id: "meridian",
-    title: "Meridian",
-    category: "Power Generation Control Systems",
-    location: "South Africa",
-    year: "2024",
+    id: "navair",
+    title: "NAVAIR Metrology & Calibration Lab",
+    category: "Defense Metrology Controls & Commissioning",
+    location: "Guam",
+    year: "2022",
+    tag: "U.S. Navy / Defense",
+    image: projectVantage,
+  },
+  {
+    id: "fermilab",
+    title: "Fermilab",
+    category: "Mission-Critical Laboratory Infrastructure",
+    location: "Chicago Area, USA",
+    year: "2020",
+    tag: "National Research Facility",
     image: projectMeridian,
   },
   {
-    id: "nexus",
-    title: "Nexus",
-    category: "SCADA Validation — Water Treatment",
-    location: "Australia",
+    id: "rmaf",
+    title: "Royal Malaysian Air Force",
+    category: "International Metrology & Calibration Lab",
+    location: "Malaysia",
     year: "2023",
-    image: projectNexus,
-  },
-  {
-    id: "forge",
-    title: "Forge",
-    category: "PLC Commissioning — Steel Manufacturing",
-    location: "Germany",
-    year: "2023",
+    tag: "International Defense",
     image: projectForge,
   },
   {
-    id: "vantage",
-    title: "Vantage",
-    category: "SIS Validation — LNG Terminal",
-    location: "Qatar",
-    year: "2024",
-    image: projectVantage,
+    id: "kingsbay",
+    title: "Kings Bay Submarine Metrology Lab",
+    category: "Naval Precision Measurement Facility",
+    location: "Georgia, USA",
+    year: "2021",
+    tag: "U.S. Navy / Submarine Support",
+    image: projectNexus,
   },
 ];
 
@@ -57,7 +62,7 @@ export default function Projects() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 md:mb-24">
           <h2 className="font-display text-5xl md:text-7xl font-bold tracking-tight">Projects.</h2>
           <p className="text-muted-foreground mt-4 md:mt-0 max-w-sm">
-            A selection of control system commissioning and validation projects delivered across the globe.
+            Mission-critical controls, metrology, and commissioning delivered across government, defense, research, and international facilities.
           </p>
         </div>
 
@@ -81,8 +86,11 @@ export default function Projects() {
                   className="w-full h-full object-cover"
                 />
 
-                {/* Location badge */}
+                {/* Tag badge */}
                 <div className="absolute bottom-4 left-4 z-20 px-3 py-1.5 rounded-full glass-panel text-xs font-medium tracking-wide text-white/80">
+                  {project.tag}
+                </div>
+                <div className="absolute top-4 left-4 z-20 px-3 py-1.5 rounded-full glass-panel text-xs font-medium tracking-wide text-white/60">
                   {project.location}
                 </div>
 
@@ -93,14 +101,44 @@ export default function Projects() {
 
               <div className="flex justify-between items-start">
                 <div>
-                  <h3 className="font-display text-3xl font-semibold mb-1 group-hover:text-gradient-chrome transition-colors">{project.title}</h3>
-                  <p className="text-muted-foreground text-sm">{project.category}</p>
+                  <h3 className="font-display text-2xl font-semibold mb-1 group-hover:text-gradient-chrome transition-colors leading-tight">{project.title}</h3>
+                  <p className="text-muted-foreground text-sm mt-1">{project.category}</p>
                 </div>
-                <span className="text-sm font-mono text-muted-foreground mt-1">{project.year}</span>
+                <span className="text-sm font-mono text-muted-foreground mt-1 ml-4 shrink-0">{project.year}</span>
               </div>
             </motion.div>
           ))}
         </div>
+
+        {/* Additional project mentions */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="mt-24 pt-16 border-t border-border"
+        >
+          <p className="text-sm uppercase tracking-widest text-muted-foreground mb-8">Also Delivered</p>
+          <div className="flex flex-wrap gap-3">
+            {[
+              "Redstone Arsenal Metrology Lab",
+              "Fort Stewart UAV Facility",
+              "Bureau of Standards — Kingston, Jamaica",
+              "Hewlett-Packard Data Center, Atlanta",
+              "Ohio University Campus BAS",
+              "Dominican Hospital, CA",
+              "MARTA Transit Facilities",
+              "Monterey Municipal Facilities",
+            ].map((name) => (
+              <span
+                key={name}
+                className="px-4 py-2 rounded-full glass-panel border border-white/10 text-sm text-muted-foreground"
+              >
+                {name}
+              </span>
+            ))}
+          </div>
+        </motion.div>
       </div>
     </section>
   );

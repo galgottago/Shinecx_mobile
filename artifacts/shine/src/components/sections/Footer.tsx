@@ -7,14 +7,15 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-16 mb-32">
           <div className="md:col-span-6">
             <h2 className="font-display text-5xl md:text-7xl font-bold mb-8">
-              Have a project that needs <span className="text-gradient-chrome">commissioning?</span>
+              Have a mission-critical project that needs <span className="text-gradient-chrome">commissioning?</span>
             </h2>
             <a
-              href="mailto:hello@shinecv.com"
+              href="mailto:71wagon@gmail.com"
               className="text-2xl md:text-4xl text-muted-foreground hover:text-white transition-colors border-b border-transparent hover:border-white pb-2 inline-block"
             >
-              hello@shinecv.com
+              71wagon@gmail.com
             </a>
+            <p className="mt-4 text-muted-foreground">Morgan Hill, CA &nbsp;·&nbsp; 408-781-9547</p>
           </div>
 
           <div className="md:col-span-3">
