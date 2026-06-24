@@ -1,48 +1,53 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
-import projectAura from "@/assets/project-aura.png";
-import projectVessel from "@/assets/project-vessel.png";
-import projectEcho from "@/assets/project-echo.png";
-import projectPrism from "@/assets/project-prism.png";
-import projectLumina from "@/assets/project-lumina.png";
+import projectAtlas from "@/assets/project-atlas.png";
+import projectMeridian from "@/assets/project-meridian.png";
+import projectNexus from "@/assets/project-nexus.png";
+import projectForge from "@/assets/project-forge.png";
+import projectVantage from "@/assets/project-vantage.png";
 
 const projects = [
   {
-    id: "aura",
-    title: "Aura",
-    category: "Spatial Installation",
+    id: "atlas",
+    title: "Atlas",
+    category: "DCS Commissioning — Petrochemical",
+    location: "Oman",
     year: "2024",
-    image: projectAura,
+    image: projectAtlas,
   },
   {
-    id: "vessel",
-    title: "Vessel",
-    category: "Ceramic Arts & Branding",
+    id: "meridian",
+    title: "Meridian",
+    category: "Power Generation Control Systems",
+    location: "South Africa",
+    year: "2024",
+    image: projectMeridian,
+  },
+  {
+    id: "nexus",
+    title: "Nexus",
+    category: "SCADA Validation — Water Treatment",
+    location: "Australia",
     year: "2023",
-    image: projectVessel,
+    image: projectNexus,
   },
   {
-    id: "echo",
-    title: "Echo",
-    category: "Architectural Design",
-    year: "2024",
-    image: projectEcho,
-  },
-  {
-    id: "prism",
-    title: "Prism",
-    category: "Editorial Publication",
+    id: "forge",
+    title: "Forge",
+    category: "PLC Commissioning — Steel Manufacturing",
+    location: "Germany",
     year: "2023",
-    image: projectPrism,
+    image: projectForge,
   },
   {
-    id: "lumina",
-    title: "Lumina",
-    category: "Industrial Design",
+    id: "vantage",
+    title: "Vantage",
+    category: "SIS Validation — LNG Terminal",
+    location: "Qatar",
     year: "2024",
-    image: projectLumina,
-  }
+    image: projectVantage,
+  },
 ];
 
 export default function Projects() {
@@ -50,8 +55,10 @@ export default function Projects() {
     <section id="work" className="py-24 px-6 bg-background">
       <div className="container mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 md:mb-24">
-          <h2 className="font-display text-5xl md:text-7xl font-bold tracking-tight">Archive.</h2>
-          <p className="text-muted-foreground mt-4 md:mt-0 max-w-sm">A selection of curated projects that define the Shine standard.</p>
+          <h2 className="font-display text-5xl md:text-7xl font-bold tracking-tight">Projects.</h2>
+          <p className="text-muted-foreground mt-4 md:mt-0 max-w-sm">
+            A selection of control system commissioning and validation projects delivered across the globe.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-16 md:gap-y-32">
@@ -62,29 +69,34 @@ export default function Projects() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.8, delay: (index % 2) * 0.2 }}
-              className={`group cursor-pointer ${index % 2 === 1 ? 'md:mt-32' : ''}`}
+              className={`group cursor-pointer ${index % 2 === 1 ? "md:mt-32" : ""}`}
             >
-              <div className="relative aspect-[3/4] overflow-hidden rounded-xl bg-card hover-glow mb-6">
-                <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500 z-10" />
-                <motion.img 
+              <div className="relative aspect-[3/4] overflow-hidden rounded-xl bg-card hover-glow hover-glow-chrome mb-6 transition-all duration-300">
+                <div className="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors duration-500 z-10" />
+                <motion.img
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.7, ease: "easeOut" }}
-                  src={project.image} 
+                  src={project.image}
                   alt={project.title}
                   className="w-full h-full object-cover"
                 />
-                
+
+                {/* Location badge */}
+                <div className="absolute bottom-4 left-4 z-20 px-3 py-1.5 rounded-full glass-panel text-xs font-medium tracking-wide text-white/80">
+                  {project.location}
+                </div>
+
                 <div className="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <ArrowUpRight className="w-5 h-5 text-white" />
                 </div>
               </div>
-              
+
               <div className="flex justify-between items-start">
                 <div>
-                  <h3 className="font-display text-3xl font-semibold mb-2 group-hover:text-primary transition-colors">{project.title}</h3>
-                  <p className="text-muted-foreground">{project.category}</p>
+                  <h3 className="font-display text-3xl font-semibold mb-1 group-hover:text-gradient-chrome transition-colors">{project.title}</h3>
+                  <p className="text-muted-foreground text-sm">{project.category}</p>
                 </div>
-                <span className="text-sm font-mono text-muted-foreground">{project.year}</span>
+                <span className="text-sm font-mono text-muted-foreground mt-1">{project.year}</span>
               </div>
             </motion.div>
           ))}

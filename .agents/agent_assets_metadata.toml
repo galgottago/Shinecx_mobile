@@ -41,10 +41,40 @@ title = "Lumina lighting collection"
 id = "ASRsNSNCs6nAWVrEW3duq"
 uri = "file://artifacts/shine/src/assets/studio.png"
 type = "image"
-title = "Creative studio interior"
+title = "generated_image"
 
 [[generated]]
 id = "K_MstYy5lA6ZzcBNQa2Cq"
 uri = "file://attached_assets/generated_images/the_word_shine_as_4c38.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "HVv3nQKg-yJPeH6tQmWBA"
+uri = "file://artifacts/shine/src/assets/project-atlas.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "K80baU3KwfVxPo33SYjdi"
+uri = "file://artifacts/shine/src/assets/project-meridian.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "3SZfYCJ0qIQZZq-45aHZ2"
+uri = "file://artifacts/shine/src/assets/project-nexus.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "OfQ51gQTNVt8DCuQoBLXV"
+uri = "file://artifacts/shine/src/assets/project-vantage.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "OqfWX08FEXZyDzD8zPR4c"
+uri = "file://artifacts/shine/src/assets/project-forge.png"
 type = "image"
 title = "generated_image"

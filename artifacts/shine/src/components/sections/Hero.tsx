@@ -58,8 +58,8 @@ export default function Hero() {
           transition={{ duration: 1, delay: 0.9 }}
           className="text-base md:text-xl text-muted-foreground max-w-xl mx-auto font-light leading-relaxed mb-12"
         >
-          We curate, craft, and promote original projects that leave a mark.
-          A luminous studio where quality work speaks for itself.
+          We commission and validate control projects around the world — from
+          factory acceptance testing through to final site handover.
         </motion.p>
 
         <motion.div
