@@ -63,7 +63,7 @@
   --popover-foreground: 0 0% 98%;
   --popover-border: 0 0% 12%;
 
-  --primary: 43 100% 50%; /* gold/amber */
+  --primary: 43 65% 51%; /* metallic gold #D4AF37 */
   --primary-foreground: 0 0% 9%;
   
   --secondary: 0 0% 12%;
@@ -72,7 +72,7 @@
   --muted: 0 0% 12%;
   --muted-foreground: 0 0% 65%;
 
-  --accent: 43 100% 50%;
+  --accent: 43 65% 51%;
   --accent-foreground: 0 0% 9%;
 
   --destructive: 0 84% 60%;
@@ -80,7 +80,7 @@
 
   --border: 0 0% 12%;
   --input: 0 0% 12%;
-  --ring: 43 100% 50%;
+  --ring: 43 65% 51%;
 
   --app-font-sans: 'Inter', sans-serif;
   --app-font-serif: Georgia, serif;
@@ -103,9 +103,37 @@
 }
 
 .text-gradient-gold {
-  background: linear-gradient(to right, #fcd34d, #f59e0b);
+  background: linear-gradient(to right, #e8cc6a, #D4AF37, #b8922a);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+/* Blue-to-pink chrome gradient matching the Shine brand logo */
+.text-gradient-chrome {
+  background: linear-gradient(135deg, #38bdf8 0%, #818cf8 40%, #e879f9 70%, #fb7185 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.border-gradient-chrome {
+  position: relative;
+}
+.border-gradient-chrome::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, #38bdf8, #818cf8, #e879f9);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.hover-glow-chrome:hover {
+  box-shadow: 0 0 40px rgba(129, 140, 248, 0.25), 0 0 80px rgba(232, 121, 249, 0.1);
 }
 
 .glass-panel {

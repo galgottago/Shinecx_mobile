@@ -42,3 +42,9 @@ id = "ASRsNSNCs6nAWVrEW3duq"
 uri = "file://artifacts/shine/src/assets/studio.png"
 type = "image"
 title = "Creative studio interior"
+
+[[generated]]
+id = "K_MstYy5lA6ZzcBNQa2Cq"
+uri = "file://attached_assets/generated_images/the_word_shine_as_4c38.png"
+type = "image"
+title = "generated_image"

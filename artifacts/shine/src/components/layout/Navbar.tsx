@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
+import shineLogo from "/shine-logo.png";
 
 export default function Navbar() {
   return (
@@ -7,13 +8,14 @@ export default function Navbar() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-      className="fixed top-0 left-0 right-0 z-50 px-6 py-6 md:px-12 flex items-center justify-between pointer-events-none"
+      className="fixed top-0 left-0 right-0 z-50 px-6 py-4 md:px-12 flex items-center justify-between pointer-events-none"
     >
       <Link href="/" className="pointer-events-auto group">
-        <div className="font-display font-bold text-2xl tracking-tighter relative">
-          SHINE
-          <span className="absolute -right-2 top-0 w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
-        </div>
+        <img
+          src={shineLogo}
+          alt="Shine"
+          className="h-12 w-auto object-contain drop-shadow-[0_0_12px_rgba(129,140,248,0.5)] group-hover:drop-shadow-[0_0_20px_rgba(232,121,249,0.6)] transition-all duration-300"
+        />
       </Link>
 
       <nav className="hidden md:flex items-center gap-8 pointer-events-auto glass-panel px-6 py-3 rounded-full">

@@ -35,8 +35,8 @@ export default function Footer() {
         
         <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-border/50 text-sm text-muted-foreground">
           <p>© {new Date().getFullYear()} Shine Studio. All rights reserved.</p>
-          <div className="font-display font-bold text-2xl tracking-tighter mt-4 md:mt-0 text-white/20">
-            SHINE
+          <div className="mt-4 md:mt-0">
+            <img src="/shine-logo.png" alt="Shine" className="h-8 w-auto object-contain opacity-20" />
           </div>
           <p className="mt-4 md:mt-0">Designed to be remembered.</p>
         </div>
