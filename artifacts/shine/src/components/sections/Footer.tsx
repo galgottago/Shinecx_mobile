@@ -1,10 +1,11 @@
 import { motion } from "framer-motion";
+import { Linkedin } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer id="contact" className="pt-32 pb-10 px-6 bg-background relative border-t border-border">
+    <footer className="pt-20 pb-10 px-6 bg-background relative border-t border-border">
       <div className="container mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-16 mb-32">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-16 mb-20">
           <div className="md:col-span-6">
             <h2 className="font-display text-5xl md:text-7xl font-bold mb-8">
               Have a mission-critical project that needs <span className="text-gradient-chrome">commissioning?</span>
@@ -30,8 +31,21 @@ export default function Footer() {
           <div className="md:col-span-3">
             <h4 className="font-semibold mb-6 uppercase tracking-widest text-sm text-muted-foreground">Connect</h4>
             <ul className="space-y-4">
-              <li><a href="#" className="hover:text-primary transition-colors text-lg">LinkedIn</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors text-lg">Instagram</a></li>
+              <li>
+                <a
+                  href="#"
+                  className="inline-flex items-center gap-2 hover:text-primary transition-colors text-lg"
+                  aria-label="LinkedIn profile (link coming soon)"
+                >
+                  <Linkedin className="w-5 h-5" />
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a href="mailto:71wagon@gmail.com" className="hover:text-primary transition-colors text-lg text-muted-foreground">
+                  Email
+                </a>
+              </li>
             </ul>
           </div>
         </div>

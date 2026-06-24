@@ -1,7 +1,9 @@
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 import heroBg from "@/assets/hero-bg.png";
 import shineLogo from "/shine-logo.png";
+
+const CAPABILITY_PDF_URL = "https://drive.google.com/file/d/1GVr_GziIibd302A6SlROKE7thNsZW8DZ/view?usp=drivesdk";
 
 export default function Hero() {
   return (
@@ -66,24 +68,40 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 1.1 }}
-          className="flex flex-col sm:flex-row items-center gap-4"
+          className="flex flex-col sm:flex-row items-center gap-4 mb-5"
         >
           <a
-            href="#work"
-            className="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full font-medium text-base overflow-hidden transition-all hover:scale-105 border-gradient-chrome"
+            href="#contact"
+            className="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full font-medium text-base overflow-hidden transition-all hover:scale-105"
             style={{
               background: "linear-gradient(135deg, #38bdf8 0%, #818cf8 40%, #e879f9 70%, #fb7185 100%)",
               color: "#fff",
             }}
           >
-            <span className="relative z-10">Explore the Archive</span>
+            <span className="relative z-10">Let's Work Together</span>
             <ArrowRight className="w-5 h-5 relative z-10 group-hover:translate-x-1 transition-transform" />
           </a>
           <a
-            href="#contact"
+            href="#work"
             className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-medium text-base glass-panel border border-white/10 hover:border-white/25 transition-all text-white/80 hover:text-white"
           >
-            Get in Touch
+            Explore the Archive
+          </a>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 1.3 }}
+        >
+          <a
+            href={CAPABILITY_PDF_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-white transition-colors"
+          >
+            <Download className="w-4 h-4" />
+            Download Capability Statement
           </a>
         </motion.div>
       </div>

@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Download } from "lucide-react";
 
 const strengths = [
   "BAS / DDC Controls",
@@ -14,6 +15,8 @@ const strengths = [
   "Project Leadership",
   "Site Supervision",
 ];
+
+const CAPABILITY_PDF_URL = "https://drive.google.com/file/d/1GVr_GziIibd302A6SlROKE7thNsZW8DZ/view?usp=drivesdk";
 
 export default function About() {
   return (
@@ -33,6 +36,26 @@ export default function About() {
             transition={{ duration: 0.9 }}
             className="md:col-span-5"
           >
+            {/* Headshot */}
+            <div className="mb-10">
+              <div
+                className="relative mx-auto md:mx-0 w-48 h-48 rounded-2xl overflow-hidden mb-8"
+                style={{
+                  boxShadow: "0 0 40px rgba(129,140,248,0.25), 0 0 80px rgba(232,121,249,0.12)",
+                  border: "1px solid rgba(255,255,255,0.1)"
+                }}
+              >
+                <img
+                  src="/bobbi-jo-headshot.png"
+                  alt="Bobbi Jo Smith"
+                  className="w-full h-full object-cover object-center"
+                />
+                <div className="absolute inset-0" style={{
+                  background: "linear-gradient(to bottom, transparent 60%, rgba(0,0,0,0.4) 100%)"
+                }} />
+              </div>
+            </div>
+
             {/* Name block */}
             <div className="mb-10">
               <p className="text-sm uppercase tracking-widest text-primary font-semibold mb-4">The Specialist</p>
@@ -43,6 +66,19 @@ export default function About() {
               <p className="text-muted-foreground text-base leading-relaxed mt-4">
                 Senior Mission-Critical Controls, BAS &amp; Metrology Facilities Specialist
               </p>
+            </div>
+
+            {/* Capability Statement Download */}
+            <div className="mb-10">
+              <a
+                href={CAPABILITY_PDF_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-medium glass-panel border border-white/15 hover:border-primary/50 transition-all text-white/80 hover:text-white group"
+              >
+                <Download className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" />
+                View Capability Statement
+              </a>
             </div>
 
             {/* Career line */}
@@ -78,9 +114,22 @@ export default function About() {
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
               With 20+ years spanning Honeywell, Precision Environments, Trane, MARTA, and Johnson Controls, Bobbi Jo has built a career in the environments that demand the most — government, defense, naval, aerospace, healthcare, data centers, cleanrooms, and international metrology labs.
             </p>
-            <p className="text-muted-foreground text-base leading-relaxed mb-12">
+            <p className="text-muted-foreground text-base leading-relaxed mb-10">
               Combining deep BAS/DDC programming knowledge with hands-on field trades, project management, and the ability to operate independently on remote or classified sites, she brings a rare combination of technical depth and accountability to every engagement.
             </p>
+
+            {/* CTA — scroll to contact */}
+            <div className="mb-12">
+              <a
+                href="#contact"
+                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-medium text-base transition-all hover:scale-105 text-white"
+                style={{
+                  background: "linear-gradient(135deg, #38bdf8 0%, #818cf8 40%, #e879f9 70%, #fb7185 100%)",
+                }}
+              >
+                Let's Work Together
+              </a>
+            </div>
 
             {/* Core strengths */}
             <p className="text-sm uppercase tracking-widest text-muted-foreground mb-5">Core Strengths</p>
