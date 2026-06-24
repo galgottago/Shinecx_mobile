@@ -16,14 +16,14 @@ export default function Manifesto() {
           </div>
           <div className="md:col-span-8">
             <h3 className="font-display text-3xl md:text-5xl lg:text-6xl leading-tight font-medium text-gradient">
-              Precision-driven commissioning and validation — delivered anywhere in the world.
+              Mission critical projects demand precision control. We deliver both — with a legacy unmatched.
             </h3>
             <div className="mt-12 text-muted-foreground text-lg md:text-xl font-light leading-relaxed max-w-2xl">
               <p className="mb-6">
-                Shine specialises in the commissioning and validation of control systems for complex industrial projects. From factory acceptance testing through to final site handover, we ensure every system performs exactly as specified.
+                Twenty years of validation. Hundreds of mission-critical control systems signed off without compromise. Shine was built on the understanding that failure is not an option — and that understanding shapes every decision we make on every project.
               </p>
               <p>
-                We operate globally — oil and gas, power generation, water treatment, manufacturing, and beyond. Whatever the sector, whatever the geography, we bring the same rigour and accountability to every project we take on.
+                We operate in the world's most demanding industrial environments — oil and gas, power generation, LNG, petrochemical, steel, water — wherever precision control is the difference between a system that performs and one that fails.
               </p>
             </div>
           </div>
@@ -40,7 +40,7 @@ export default function Manifesto() {
           {[
             { value: "200+", label: "Projects Delivered" },
             { value: "30+", label: "Countries" },
-            { value: "15+", label: "Years Experience" },
+            { value: "20+", label: "Years of Validation" },
             { value: "100%", label: "FAT / SAT Pass Rate" },
           ].map((stat) => (
             <div key={stat.label}>

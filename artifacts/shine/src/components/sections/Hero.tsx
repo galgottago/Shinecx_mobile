@@ -56,10 +56,10 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.9 }}
-          className="text-base md:text-xl text-muted-foreground max-w-xl mx-auto font-light leading-relaxed mb-12"
+          className="text-base md:text-xl text-muted-foreground max-w-xl mx-auto font-light leading-relaxed mb-4"
         >
-          We commission and validate control projects around the world — from
-          factory acceptance testing through to final site handover.
+          Mission critical projects. Precision control. A legacy of validation
+          twenty years in the making — and unmatched in the field.
         </motion.p>
 
         <motion.div
