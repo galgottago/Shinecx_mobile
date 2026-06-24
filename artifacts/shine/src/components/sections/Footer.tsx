@@ -33,9 +33,10 @@ export default function Footer() {
             <ul className="space-y-4">
               <li>
                 <a
-                  href="#"
+                  href="https://www.linkedin.com/in/bobbi-jo-smith-ba477638"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 hover:text-primary transition-colors text-lg"
-                  aria-label="LinkedIn profile (link coming soon)"
                 >
                   <Linkedin className="w-5 h-5" />
                   LinkedIn
