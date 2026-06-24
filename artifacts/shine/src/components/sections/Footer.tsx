@@ -37,6 +37,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 hover:text-primary transition-colors text-lg"
+                  aria-label="Bobbi Jo's LinkedIn profile"
                 >
                   <Linkedin className="w-5 h-5" />
                   LinkedIn
