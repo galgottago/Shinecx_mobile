@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Linkedin } from "lucide-react";
+import { Heart, Linkedin } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -46,6 +46,17 @@ export default function Footer() {
               <li>
                 <a href="mailto:71wagon@gmail.com" className="hover:text-primary transition-colors text-lg text-muted-foreground">
                   Email
+                </a>
+              </li>
+              <li>
+                {/* Donate placeholder — swap href when live */}
+                <a
+                  href="#"
+                  className="inline-flex items-center gap-2 text-lg transition-colors hover:opacity-80"
+                  style={{ color: "#e879f9" }}
+                >
+                  <Heart className="w-4 h-4 fill-current" />
+                  Donate to Shine Charity
                 </a>
               </li>
             </ul>

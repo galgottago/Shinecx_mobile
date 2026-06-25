@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Heart } from "lucide-react";
 import { Link } from "wouter";
 import shineLogo from "/shine-logo.png";
 
@@ -28,6 +29,15 @@ export default function Navbar() {
             {item}
           </a>
         ))}
+        {/* Donate placeholder — swap href when live */}
+        <a
+          href="#"
+          className="inline-flex items-center gap-1.5 text-sm font-medium transition-colors"
+          style={{ color: "#e879f9" }}
+        >
+          <Heart className="w-3.5 h-3.5 fill-current" />
+          Donate
+        </a>
       </nav>
 
       {/* Beta sign-up CTA */}
