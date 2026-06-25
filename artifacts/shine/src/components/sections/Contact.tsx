@@ -1,6 +1,26 @@
-import { motion } from "framer-motion";
+import { useEffect, useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 
 export default function Contact() {
+  const [submitted, setSubmitted] = useState(false);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("submitted") === "true") {
+      setSubmitted(true);
+      params.delete("submitted");
+      const newUrl =
+        window.location.pathname +
+        (params.toString() ? "?" + params.toString() : "") +
+        window.location.hash;
+      window.history.replaceState({}, "", newUrl);
+      const contactEl = document.getElementById("contact");
+      if (contactEl) {
+        setTimeout(() => contactEl.scrollIntoView({ behavior: "smooth" }), 100);
+      }
+    }
+  }, []);
+
   return (
     <section id="contact" className="py-32 px-6 bg-background relative overflow-hidden">
       <div className="absolute inset-0 pointer-events-none" style={{
@@ -23,6 +43,32 @@ export default function Contact() {
             Have a mission-critical project that needs commissioning or validation? Send a message and Bobbi Jo will respond within one business day.
           </p>
         </motion.div>
+
+        <AnimatePresence>
+          {submitted && (
+            <motion.div
+              key="thank-you"
+              initial={{ opacity: 0, y: -12, scale: 0.97 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -12, scale: 0.97 }}
+              transition={{ duration: 0.5 }}
+              className="mb-8 rounded-2xl border border-primary/30 bg-primary/10 px-6 py-5 flex items-start gap-4"
+            >
+              <div className="mt-0.5 flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center"
+                style={{ background: "linear-gradient(135deg, #38bdf8 0%, #818cf8 60%, #e879f9 100%)" }}>
+                <svg viewBox="0 0 20 20" fill="currentColor" className="w-4 h-4 text-white">
+                  <path fillRule="evenodd" d="M16.704 5.296a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 111.414-1.414L8 12.586l7.296-7.29a1 1 0 011.408.004z" clipRule="evenodd" />
+                </svg>
+              </div>
+              <div>
+                <p className="font-semibold text-white text-base">Message received — thank you!</p>
+                <p className="text-muted-foreground text-sm mt-1">
+                  Bobbi Jo will be in touch within one business day.
+                </p>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
 
         <motion.form
           initial={{ opacity: 0, y: 40 }}
