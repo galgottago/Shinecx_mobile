@@ -20,7 +20,7 @@ export default function Navbar() {
       </Link>
 
       <nav className="hidden md:flex items-center gap-8 pointer-events-auto glass-panel px-6 py-3 rounded-full">
-        {["Work", "Studio", "Approach", "Contact"].map((item) => (
+        {["Work", "Approach", "Codebooks", "Contact"].map((item) => (
           <a
             key={item}
             href={`#${item.toLowerCase()}`}

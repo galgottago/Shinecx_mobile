@@ -5,6 +5,7 @@ import Manifesto from "@/components/sections/Manifesto";
 import About from "@/components/sections/About";
 import Projects from "@/components/sections/Projects";
 import Services from "@/components/sections/Services";
+import Codebooks from "@/components/sections/Codebooks";
 import Studio from "@/components/sections/Studio";
 import Contact from "@/components/sections/Contact";
 import Footer from "@/components/sections/Footer";
@@ -24,6 +25,7 @@ export default function Home() {
         <About />
         <Projects />
         <Services />
+        <Codebooks />
         <Studio />
         <Contact />
       </main>
