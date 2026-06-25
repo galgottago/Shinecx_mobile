@@ -93,6 +93,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 1.3 }}
+          className="flex flex-col sm:flex-row items-center gap-4"
         >
           <a
             href={CAPABILITY_PDF_URL}
@@ -102,6 +103,17 @@ export default function Hero() {
           >
             <Download className="w-4 h-4" />
             Download Capability Statement
+          </a>
+
+          <span className="hidden sm:block text-white/20">·</span>
+
+          {/* Beta app sign-up — swap href when live */}
+          <a
+            href="#"
+            className="inline-flex items-center gap-2 text-sm font-medium transition-colors text-gradient-chrome hover:opacity-80"
+          >
+            <span className="w-1.5 h-1.5 rounded-full flex-shrink-0 animate-pulse" style={{ background: "linear-gradient(135deg, #38bdf8, #e879f9)" }} />
+            Sign up — App Beta Coming Soon
           </a>
         </motion.div>
       </div>

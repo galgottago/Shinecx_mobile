@@ -30,6 +30,16 @@ export default function Navbar() {
         ))}
       </nav>
 
+      {/* Beta sign-up CTA */}
+      <a
+        href="#"
+        className="hidden md:inline-flex pointer-events-auto items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-white transition-all hover:scale-105 hover:opacity-90"
+        style={{ background: "linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #e879f9 100%)" }}
+      >
+        <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
+        Sign Up — Beta
+      </a>
+
       <button className="md:hidden pointer-events-auto w-10 h-10 flex flex-col items-center justify-center gap-1.5 glass-panel rounded-full">
         <span className="w-4 h-0.5 bg-foreground block" />
         <span className="w-4 h-0.5 bg-foreground block" />
