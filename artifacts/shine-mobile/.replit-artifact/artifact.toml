@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/shine-mobile/"
+title = "Shine Mobile"
+version = "1.0.0"
+id = "artifacts/shine-mobile"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/shine-mobile/" ]
+localPort = 24957
+
+[services.development]
+run = "pnpm --filter @workspace/shine-mobile run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/shine-mobile", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/shine-mobile", "run", "serve" ]
+
+[services.env]
+PORT = "24957"
+BASE_PATH = "/shine-mobile/"

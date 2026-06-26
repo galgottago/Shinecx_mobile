@@ -78,3 +78,15 @@ id = "OqfWX08FEXZyDzD8zPR4c"
 uri = "file://artifacts/shine/src/assets/project-forge.png"
 type = "image"
 title = "generated_image"
+
+[[generated]]
+id = "vv6vobX8lqdQnIdNXu1dn"
+uri = "file://attached_assets/generated_images/shine_icon.png"
+type = "image"
+title = "shine mobile icon"
+
+[[generated]]
+id = "twd3Q_oo_OfvbVIA6KJH1"
+uri = "file://artifacts/shine-mobile/assets/images/headshot.png"
+type = "image"
+title = "generated_image"
