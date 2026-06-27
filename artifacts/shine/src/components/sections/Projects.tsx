@@ -19,7 +19,7 @@ const projects = [
   },
   {
     id: "navair",
-    title: "NAVAIR Metrology & Calibration Lab",
+    title: "NAVAIR Guam Metrology & Calibration Lab",
     category: "Defense Metrology Controls & Commissioning",
     location: "Guam",
     year: "2022",
