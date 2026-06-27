@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
-import projectAtlas from "@/assets/project-atlas.png";
+import projectAtlas from "@/assets/project-atlas.webp";
 import projectMeridian from "@/assets/project-meridian.png";
 import projectNexus from "@/assets/project-nexus.png";
 import projectForge from "@/assets/project-forge.png";
