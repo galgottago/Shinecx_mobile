@@ -1,6 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
+import { LinearGradient } from "expo-linear-gradient";
 import { Image } from "expo-image";
-import React from "react";
+import React, { useState } from "react";
 import {
   Platform,
   ScrollView,
@@ -34,6 +35,7 @@ export default function AboutScreen() {
   const insets = useSafeAreaInsets();
   const isWeb = Platform.OS === "web";
   const topPad = isWeb ? 67 : insets.top;
+  const [headshotError, setHeadshotError] = useState(false);
 
   return (
     <View style={[styles.container, { backgroundColor: colors.background }]}>
@@ -64,12 +66,22 @@ export default function AboutScreen() {
               { backgroundColor: colors.secondary, borderColor: colors.border },
             ]}
           >
-            <Image
-              source={require("@/assets/images/headshot.png")}
-              style={styles.headshot}
-              contentFit="cover"
-              transition={300}
-            />
+            {headshotError ? (
+              <LinearGradient
+                colors={["#6366f1", "#8b5cf6"]}
+                style={styles.headshotFallback}
+              >
+                <Ionicons name="person" size={36} color="#fff" />
+              </LinearGradient>
+            ) : (
+              <Image
+                source={require("@/assets/images/headshot.png")}
+                style={styles.headshot}
+                contentFit="cover"
+                transition={300}
+                onError={() => setHeadshotError(true)}
+              />
+            )}
           </View>
           <View style={styles.profileInfo}>
             <Text style={[styles.profileName, { color: colors.foreground }]}>
@@ -203,6 +215,13 @@ const styles = StyleSheet.create({
     width: 72,
     height: 72,
     borderRadius: 36,
+  },
+  headshotFallback: {
+    width: 72,
+    height: 72,
+    borderRadius: 36,
+    alignItems: "center",
+    justifyContent: "center",
   },
   profileInfo: {
     flex: 1,
