@@ -128,7 +128,7 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.9, delay: 0.15 }}
-          action="https://formsubmit.co/71wagon@gmail.com"
+          action="https://formsubmit.co/ShineBrighter@gmail.com"
           method="POST"
           className="space-y-5"
         >

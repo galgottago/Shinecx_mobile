@@ -11,10 +11,10 @@ export default function Footer() {
               Have a mission-critical project that needs <span className="text-gradient-chrome">commissioning?</span>
             </h2>
             <a
-              href="mailto:71wagon@gmail.com"
+              href="mailto:ShineBrighter@gmail.com"
               className="text-2xl md:text-4xl text-muted-foreground hover:text-white transition-colors border-b border-transparent hover:border-white pb-2 inline-block"
             >
-              71wagon@gmail.com
+              ShineBrighter@gmail.com
             </a>
             <p className="mt-4 text-muted-foreground">Morgan Hill, CA &nbsp;·&nbsp; 408-781-9547</p>
           </div>
@@ -44,7 +44,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="mailto:71wagon@gmail.com" className="hover:text-primary transition-colors text-lg text-muted-foreground">
+                <a href="mailto:ShineBrighter@gmail.com" className="hover:text-primary transition-colors text-lg text-muted-foreground">
                   Email
                 </a>
               </li>
