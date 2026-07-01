@@ -48,7 +48,7 @@ const projects = [
     id: "kingsbay",
     title: "Kings Bay Submarine Metrology Lab",
     category: "Naval Precision Measurement Facility",
-    location: "Georgia, USA",
+    location: "St. Marys, Georgia",
     year: "2021",
     tag: "U.S. Navy / Submarine Support",
     image: projectNexus,
