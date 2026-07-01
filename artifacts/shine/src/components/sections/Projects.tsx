@@ -39,7 +39,7 @@ const projects = [
     id: "rmaf",
     title: "Royal Malaysian Air Force",
     category: "International Metrology & Calibration Lab",
-    location: "Malaysia",
+    location: "Butterworth AFB, Malaysia",
     year: "2023",
     tag: "International Defense",
     image: projectForge,
